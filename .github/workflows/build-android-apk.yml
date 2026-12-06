@@ -19,7 +19,7 @@ jobs:
 
       - name: Build web bundle
         run: |
-          npm install
+          npm install --legacy-peer-deps
           npm run build
           rm -rf android/app/src/main/assets/public
           mkdir -p android/app/src/main/assets/public
